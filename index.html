@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebijakan Privasi – PresensiApp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1a1a2e;
+      --muted: #5a5a72;
+      --accent: #c0392b;
+      --rule: #d4d0c8;
+      --bg: #f7f5f0;
+      --card: #ffffff;
+      --serif: 'Source Serif 4', Georgia, serif;
+      --display: 'Playfair Display', Georgia, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: var(--ink);
+      color: #fff;
+      padding: 56px 0 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(255,255,255,0.03) 0px,
+        rgba(255,255,255,0.03) 1px,
+        transparent 1px,
+        transparent 60px
+      );
+    }
+    .header-badge {
+      display: inline-block;
+      font-family: var(--serif);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 4px 14px;
+      border-radius: 2px;
+      margin-bottom: 18px;
+    }
+    header h1 {
+      font-family: var(--display);
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    header h1 span { color: #e8e0d0; font-weight: 300; font-style: italic; }
+    .header-meta {
+      font-size: 13px;
+      color: #9090a8;
+      letter-spacing: 0.05em;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Intro strip */
+    .intro-strip {
+      background: var(--accent);
+      color: #fff;
+      padding: 20px 32px;
+      font-size: 14px;
+      line-height: 1.6;
+      font-style: italic;
+    }
+
+    /* Content */
+    main {
+      padding: 56px 0 80px;
+    }
+
+    section {
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--rule);
+    }
+    section:last-child { border-bottom: none; }
+
+    .section-number {
+      font-family: var(--display);
+      font-size: 11px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    h2 {
+      font-family: var(--display);
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 18px;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    p { margin-bottom: 14px; color: #2c2c40; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0;
+    }
+    ul li {
+      padding: 8px 0 8px 22px;
+      position: relative;
+      color: #2c2c40;
+      border-bottom: 1px solid #ece9e2;
+    }
+    ul li:last-child { border-bottom: none; }
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Highlight box */
+    .highlight {
+      background: #fff8f7;
+      border-left: 3px solid var(--accent);
+      padding: 18px 24px;
+      margin: 20px 0;
+      font-size: 15px;
+    }
+
+    /* Contact box */
+    .contact-box {
+      background: var(--ink);
+      color: #e8e0d0;
+      padding: 32px 36px;
+      margin-top: 20px;
+    }
+    .contact-box h3 {
+      font-family: var(--display);
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    .contact-box p { color: #b0aac0; margin-bottom: 8px; font-size: 15px; }
+    .contact-box strong { color: #e8e0d0; }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: #6060788;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: #5a5a72;
+      letter-spacing: 0.05em;
+    }
+    footer span { color: var(--accent); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-badge">Dokumen Resmi</div>
+    <h1>Kebijakan Privasi<br><span>Prima SAE</span></h1>
+    <p class="header-meta">BKPSDM Kota Batu &nbsp;·&nbsp; Berlaku sejak 1 Januari 2026</p>
+  </div>
+</header>
+
+<div class="intro-strip">
+  <div class="container">
+    Aplikasi Prima SAE dikembangkan oleh BKPSDM Kota Batu sebagai sistem absensi online untuk Aparatur Sipil Negara (ASN). Kebijakan privasi ini menjelaskan cara kami mengumpulkan, menggunakan, dan melindungi data pengguna.
+  </div>
+</div>
+
+<main>
+  <div class="container">
+
+    <section>
+      <span class="section-number">01</span>
+      <h2>Data yang Kami Kumpulkan</h2>
+      <p>Dalam rangka menjalankan fungsi absensi, aplikasi mengumpulkan data berikut:</p>
+      <ul>
+        <li>Nama lengkap dan NIP (Nomor Induk Pegawai)</li>
+        <li>Foto wajah pada saat melakukan absensi</li>
+        <li>Data lokasi GPS (koordinat latitude & longitude)</li>
+        <li>Waktu dan tanggal absensi</li>
+        <li>Alamat perangkat yang digunakan</li>
+      </ul>
+      <div class="highlight">
+        Data yang dikumpulkan hanya digunakan untuk keperluan pencatatan kehadiran ASN dan tidak dipergunakan untuk tujuan komersial apapun.
+      </div>
+    </section>
+
+    <section>
+      <span class="section-number">02</span>
+      <h2>Cara Kami Menggunakan Data</h2>
+      <p>Data yang dikumpulkan digunakan semata-mata untuk:</p>
+      <ul>
+        <li>Verifikasi kehadiran pegawai secara real-time</li>
+        <li>Pencatatan rekap absensi bulanan dan tahunan</li>
+        <li>Validasi lokasi kehadiran sesuai ketentuan instansi</li>
+        <li>Pembuatan laporan kehadiran kepada pimpinan</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-number">03</span>
+      <h2>Izin Aplikasi</h2>
+      <p>Aplikasi memerlukan izin berikut pada perangkat Anda:</p>
+      <ul>
+        <li><strong>Kamera</strong> – untuk pengambilan foto absensi</li>
+        <li><strong>Lokasi (GPS)</strong> – untuk validasi koordinat kehadiran</li>
+        <li><strong>Internet</strong> – untuk sinkronisasi data ke server</li>
+      </ul>
+      <p>Aplikasi <strong>tidak</strong> mengakses kontak, SMS, penyimpanan pribadi, atau data lain di luar daftar di atas.</p>
+    </section>
+
+    <section>
+      <span class="section-number">04</span>
+      <h2>Penyimpanan & Keamanan Data</h2>
+      <p>Seluruh data absensi disimpan pada server milik Pemerintah Kota Batu yang dikelola oleh Dinas terkait. Data dilindungi dengan:</p>
+      <ul>
+        <li>Enkripsi pada penyimpanan lokal perangkat (EncryptedSharedPreferences)</li>
+        <li>Koneksi HTTPS untuk seluruh transmisi data</li>
+        <li>Autentikasi berbasis token yang diperbarui secara berkala</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-number">05</span>
+      <h2>Berbagi Data dengan Pihak Ketiga</h2>
+      <p>Kami <strong>tidak menjual, menyewakan, atau membagikan</strong> data pribadi pengguna kepada pihak ketiga manapun, kecuali:</p>
+      <ul>
+        <li>Diwajibkan oleh peraturan perundang-undangan yang berlaku</li>
+        <li>Atas permintaan resmi dari aparat penegak hukum</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-number">06</span>
+      <h2>Hak Pengguna</h2>
+      <p>Sebagai pengguna, ASN berhak untuk:</p>
+      <ul>
+        <li>Mengakses data absensi pribadi melalui fitur riwayat dalam aplikasi</li>
+        <li>Mengajukan koreksi data jika terdapat ketidaksesuaian</li>
+        <li>Meminta penjelasan terkait penggunaan data kepada admin instansi</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-number">07</span>
+      <h2>Perubahan Kebijakan</h2>
+      <p>Kebijakan privasi ini dapat diperbarui sewaktu-waktu sesuai kebutuhan. Pengguna akan diberitahu melalui pembaruan aplikasi atau pengumuman dari instansi. Penggunaan aplikasi setelah pembaruan dianggap sebagai persetujuan terhadap kebijakan terbaru.</p>
+    </section>
+
+    <section>
+      <span class="section-number">08</span>
+      <h2>Hubungi Kami</h2>
+      <p>Jika ada pertanyaan terkait kebijakan privasi ini, silakan hubungi:</p>
+      <div class="contact-box">
+        <h3>BKPSDM Kota Batu</h3>
+        <p><strong>Badan Kepegawaian dan Pengembangan Sumber Daya Manusia</strong></p>
+        <p>Kota Batu, Jawa Timur</p>
+        <p>Website: <strong>batukota.go.id</strong></p>
+        <p>Email: <strong>bkpsdm@batukota.go.id</strong></p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  &copy; 2025 <span>BKPSDM Kota Batu</span> &nbsp;·&nbsp; PresensiApp &nbsp;·&nbsp; Hak Cipta Dilindungi
+</footer>
+
+</body>
+</html>
